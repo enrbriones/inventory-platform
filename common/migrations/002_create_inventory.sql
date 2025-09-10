@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS inventory (
+  id SERIAL PRIMARY KEY,
+  product TEXT NOT NULL UNIQUE,
+  stock INTEGER NOT NULL,
+  updated_at TIMESTAMP NOT NULL DEFAULT now()
+);
